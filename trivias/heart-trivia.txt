@@ -1,0 +1,21 @@
+Which ventricle pumps oxygen-rich blood to the body?::Left ventricle
+Which atrium receives oxygen-poor blood from the body?::Right atrium
+Which artery carries blood from the heart to the lungs?::Pulmonary Artery
+The heart beats approximately ____________ times each day.::100,000
+What is the name of the largest artery in the body?::Aorta
+Which of the following is not a systemic artery?::Pulmonary Artery
+What anatomical system is the heart a part of?::Cardiovascular system
+What is a normal resting heart rate for adults over the age 18?::60-100 bpm
+Which vein carries oxygen-rich blood to the heart from the lungs?::Pulmonary Veins
+How many chambers does a human heart have?::4
+Where is the heart located?::Chest
+What blood vessel returns oxygen-poor blood to the heart?::Vein
+What does the heart pump?::Blood
+Which ventricle pumps oxygen-poor blood to the lungs?::Right ventricle
+What blood vessel carries oxygen-rich blood to the body?::Artery
+Which part of the heart allows blood to flow in only one direction?::Valve
+What tiny blood vessels transport blood from an artery to a vein?::Capillaries
+What is a normal resting heart rate range for children?::70-100 bpm
+Which atrium receives oxygen-rich blood from the lungs?::Left atrium
+What does the heart do?::Pumps blood throughout the body
+The heart beats approximately ____________ times each day.::1,000,000

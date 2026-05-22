@@ -1,0 +1,9 @@
+What is this shape called?::Octagon
+What is this shape called?::Rhombus
+What is this shape called?::Circle
+What is this shape called?::Trapezoid
+What is this shape called?::Rhombus
+What is this shape called?::Hexagon
+What is this shape called?::Trapezoid
+What is this shape called?::Rectangle
+What is this shape called?::Octagon
